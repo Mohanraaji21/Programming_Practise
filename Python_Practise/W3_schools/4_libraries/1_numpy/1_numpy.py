@@ -71,3 +71,73 @@ arr = np.array(['mohy', 'jake', 'van', 'dhar', 'bomb'])
 
 print(arr[0])
 print(arr[1])
+
+
+'''Create Arrays Without Typing the Values
+In the chapter about creating arrays, you typed every value in a list.
+
+Often you need an array of a certain size before you have the values, for example to fill it in later.
+
+NumPy has functions that create such arrays for you.
+
+'''
+
+zero_arr = np.zeros(5)
+
+print(zero_arr)
+
+# To create a 2-D array, give the shape as a tuple: first the number of rows, then the number of columns:
+
+two_zero_arrs = np.zeros((2,3))
+print(two_zero_arrs)
+
+'''Choose the Data Type
+Use the dtype argument to get integers instead of floats:'''
+
+int_arrs_zeros = np.zeros(5, dtype=int)
+
+print(int_arrs_zeros)
+
+'''Array of Ones
+The ones() function works the same way, but every value is 1:'''
+
+ones_arr = np.ones(5)
+print(ones_arr)
+
+ones_int_arr = np.ones(5, dtype=int)
+print(ones_int_arr)
+
+'''Array With Any Value
+The full() function fills the array with a value that you choose.
+
+The first argument is the shape, and the second argument is the value'''
+
+full_arr = np.full(4, 6)
+print(full_arr)
+
+full_arr_mult = np.full((2,3), 5)
+print(full_arr_mult)
+
+'''The arange() Function
+The arange() function works like the Python range() function, but it returns a NumPy array:'''
+
+arange_arr = np.arange(5)
+
+print(arange_arr)
+
+'''Start and End
+Give two arguments to choose where the range starts and ends:'''
+
+range_arr = np.arange(3,9)
+print(range_arr)
+
+'''Step
+A third argument sets the step, the distance between the numbers:
+
+Example
+Count from 0 to 20 (not included) in steps of 5:'''
+
+step_arr = np.arange(0,20,5)
+print(step_arr)
+
+
